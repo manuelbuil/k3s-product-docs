@@ -1,6 +1,6 @@
 = Networking Services
 :description: Learn how CoreDNS, Traefik Ingress controller, Network Policy controller, and ServiceLB work in K3s
-:revdate: 2026-11-27
+:revdate: 2026-12-04
 :page-languages: [en, de, es, fr, ja, pt, zh]
 :page-revdate: {revdate}
 
