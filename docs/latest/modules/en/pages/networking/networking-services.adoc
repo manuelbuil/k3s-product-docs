@@ -105,6 +105,12 @@ K3s v1.36 and earlier::
 --
 The gateway API is installed via Traefik. The Traefik helm chart automatically installs the stable Gateway API CRDs. The transition to the standalone chart on upgrade to v1.37 is designed to preserve and transfer ownership of existing CRDs.
 
+[NOTE]
+.TCPRoute and UDPRoute
+====
+Whilst K3s include the standard v1 TCPRoute and UDPRoute CRDs, these are not currently supported by Traefik. Support for TCPRoute will be introduced in Traefik v3.8, whilst support for UDPRoute is currently unscheduled upstream, per https://github.com/traefik/traefik/issues/12322[Traefik GitHub Issue #12322].
+====
+
 [WARNING]
 .Gateway API resources
 ====
